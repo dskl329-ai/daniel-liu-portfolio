@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Daniel Liu, MA (Cantab), MBBS, PhD, FRCS (Eng)</title>
+  <meta name="description" content="Writings from Daniel Liu — HPB surgery training, pancreaticobiliary cancer research, and academic life.">
+  <link rel="canonical" href="https://danskliu.com/blog/">
+  <meta property="og:title" content="Blog — Daniel Liu">
+  <meta property="og:description" content="Writings from Daniel Liu — HPB surgery training, pancreaticobiliary cancer research, and academic life.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #f4f4f0; --bg-secondary: #ecece6; --bg-card: #ffffff;
+      --text-primary: #1a1a1a; --text-secondary: #666;
+      --accent: #2563eb; --accent-light: #dbeafe;
+      --border: #e5e5e0; --radius: 8px; --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --spacing-xs: 0.5rem; --spacing-sm: 1rem; --spacing-md: 2rem; --spacing-lg: 3rem;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Optima, 'Alegreya Sans', 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg-primary); color: var(--text-primary); line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    nav {
+      background: #1a1a1a; border-bottom: 1px solid #333;
+      padding: 0.85rem 0; position: sticky; top: 0; z-index: 100;
+    }
+    nav .container {
+      display: flex; align-items: center; justify-content: space-between;
+      max-width: 960px; margin: 0 auto; padding: 0 var(--spacing-sm);
+    }
+    nav .logo { color: #fff; font-size: 1.05rem; font-weight: 700; text-decoration: none; }
+    nav .back { color: #aaa; font-size: 0.9rem; text-decoration: none; }
+    nav .back:hover { color: #fff; }
+
+    .container { max-width: 720px; margin: 0 auto; padding: 0 var(--spacing-sm); }
+
+    .blog-index { padding: var(--spacing-lg) 0; }
+    .blog-index .page-title {
+      font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .blog-index .page-sub { color: var(--text-secondary); margin-bottom: var(--spacing-md); }
+
+    .post-card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); box-shadow: var(--shadow-sm);
+      padding: var(--spacing-md); margin-bottom: var(--spacing-sm);
+      transition: box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .post-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-color: #d5d5cf; }
+    .post-card time {
+      font-size: 0.8rem; color: var(--accent); font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;
+    }
+    .post-card h2 { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary); }
+    .post-card p { color: var(--text-secondary); font-size: 1rem; }
+    .post-card .read-more { color: var(--accent); font-weight: 600; }
+
+    footer {
+      padding: var(--spacing-md) 0; text-align: center;
+      color: var(--text-secondary); font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      .blog-index .page-title { font-size: 1.4rem; }
+    }
+  </style>
+  <script>
+    if (window.location.hostname === 'dskl329-ai.github.io') {
+      window.location.replace('https://danskliu.com' + window.location.pathname);
+    }
+  </script>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <a href="/" class="logo">Daniel Liu</a>
+      <a href="/" class="back">← Home</a>
+    </div>
+  </nav>
+
+  <main class="blog-index">
+    <div class="container">
+      <h1 class="page-title">Blog</h1>
+      <p class="page-sub">Updates from HPB surgery training, pancreaticobiliary cancer research, and academic life.</p>
+
+      <a class="post-card" href="/blog/welcome-to-my-blog.html">
+        <time datetime="2025-03-15">15 March 2025</time>
+        <h2>Welcome to My Blog</h2>
+        <p>Introducing the blog — sharing updates on HPB surgery training, translational research into extracellular vesicles and microRNA biomarkers, and academic surgical life.</p>
+        <span class="read-more">Read more →</span>
+      </a>
+
+      <a class="post-card" href="/blog/surgical-shos.html">
+        <time datetime="2014-10-17">17 October 2014</time>
+        <h2>"I'm one of the… um… new surgical SHOs here"</h2>
+        <p>Reflections on starting surgical training — originally published on the Royal College of Surgeons of England blog.</p>
+        <span class="read-more">Read more →</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Daniel Liu &middot; <a href="/">Home</a></p>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5d7ff3a9293b46e69c85d05c03f6376f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

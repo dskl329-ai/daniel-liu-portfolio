@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://danskliu.com/blog/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://danskliu.com/blog/welcome-to-my-blog.html</loc>
     <lastmod>2026-07-04</lastmod>
     <changefreq>monthly</changefreq>
